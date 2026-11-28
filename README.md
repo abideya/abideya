@@ -41,7 +41,6 @@
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=abideya&color=6C63FF&style=flat-square)
 
 *Building • Learning • Innovating*
 
