@@ -4,7 +4,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8B9EFF&center=true&vCenter=true&width=600&lines=Cloud+%26+Infrastructure+Network+Engineer;Cloud+%7C+DevOps+%7C+Networking+%7C+IoT%7C+IA" />
 
-[![LinkedIn](https://abideya.github.io/Personal-portfolio/)]
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-6C63FF?style=flat-square&logo=googlechrome)](https://abideya.github.io/Personal-portfolio/)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/eya-abid-4b7b86292/)
 
 </div>
