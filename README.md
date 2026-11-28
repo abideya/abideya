@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8B9EFF&center=true&vCenter=true&width=600&lines=Cloud+%26+Infrastructure+Network+Engineer;Cloud+%7C+DevOps+%7C+Networking+%7C+IoT%7C+IA" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8B9EFF&center=true&vCenter=true&width=600&lines=Cloud+%26+Infrastructure+Network+Engineer;Cloud+%7C+DevOps+%7C+Networking+%7C+IoT+%7C+IA" />
 
 </div>
 
