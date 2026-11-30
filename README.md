@@ -38,7 +38,6 @@
 
 <div align="center">
 
-
 *Building • Learning • Innovating*
 
 </div>
