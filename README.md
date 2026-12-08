@@ -22,30 +22,30 @@
 
 ## 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">📡 SensorWatch</h3>
-      <p>Serverless IoT monitoring and anomaly detection platform on AWS, with a React dashboard.</p>
-      <p><code>Lambda</code> <code>API Gateway</code> <code>DynamoDB</code> <code>SQS</code> <code>SNS</code> <code>S3</code> <code>CloudFormation</code> <code>React</code></p>
-      <p align="center">
-        <a href="https://github.com/abideya/SensorWatch">
-          <img src="https://img.shields.io/badge/View_Repository-1a1b27?style=for-the-badge&logo=github&logoColor=white" alt="View SensorWatch" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">⚡ Energy Monitoring</h3>
-      <p>Intelligent IoT-based energy monitoring and optimization.</p>
-      <p><code>IoT</code> <code>Energy</code> <code>Optimization</code></p>
-      <p align="center">
-        <a href="https://github.com/abideya/Intelligent-IoT-Based-Energy-Monitoring-and-Optimization">
-          <img src="https://img.shields.io/badge/View_Repository-1a1b27?style=for-the-badge&logo=github&logoColor=white" alt="View Energy Monitoring" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/abideya/SensorWatch">
+  <img width="100%" src="./assets/sensorwatch.svg" alt="SensorWatch: serverless IoT monitoring on AWS" />
+</a>
+
+<details>
+<summary><b>🔍 Explore the SensorWatch data flow</b></summary>
+
+```mermaid
+flowchart LR
+    S[IoT simulator] --> A[API Gateway] --> I[Lambda ingest]
+    I --> D[(DynamoDB)]
+    I --> N[Lambda analyze] --> T[SNS alerts]
+    W[React dashboard] --> A
+```
+
+**Detection rules:** threshold, sudden change, Z-score, low battery, silent device.
+
+</details>
+
+<br/>
+
+<a href="https://github.com/abideya/Intelligent-IoT-Based-Energy-Monitoring-and-Optimization">
+  <img width="100%" src="./assets/energy.svg" alt="Intelligent IoT-based energy monitoring and optimization" />
+</a>
 
 ## 📊 GitHub Dashboard
 
