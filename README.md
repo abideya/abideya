@@ -27,14 +27,15 @@
 
 <div align="center">
 
-[![SensorWatch](https://github-readme-stats.vercel.app/api/pin/?username=abideya&repo=SensorWatch&theme=tokyonight&hide_border=true)](https://github.com/abideya/SensorWatch)
+<a href="https://github.com/abideya/SensorWatch">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=abideya&repo=SensorWatch&theme=tokyonight&hide_border=true" />
+</a>
 
-[![Energy Monitoring](https://github-readme-stats.vercel.app/api/pin/?username=abideya&repo=Intelligent-IoT-Based-Energy-Monitoring-and-Optimization&theme=tokyonight&hide_border=true)](https://github.com/abideya/Intelligent-IoT-Based-Energy-Monitoring-and-Optimization)
+<a href="https://github.com/abideya/Intelligent-IoT-Based-Energy-Monitoring-and-Optimization">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=abideya&repo=Intelligent-IoT-Based-Energy-Monitoring-and-Optimization&theme=tokyonight&hide_border=true" />
+</a>
 
 </div>
-
-<div align="center">
-
 *Building • Learning • Innovating*
 
 </div>
