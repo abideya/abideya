@@ -23,7 +23,7 @@
 ## 🚀 Featured Projects
 
 <a href="https://github.com/abideya/SensorWatch">
-  <img width="100%" src="./sensorwatch.svg" alt="SensorWatch: serverless IoT monitoring on AWS" />
+  <img width="100%" src="./sensorwatch (1).svg" alt="SensorWatch: serverless IoT monitoring on AWS" />
 </a>
 
 <details>
@@ -44,7 +44,7 @@ flowchart LR
 <br/>
 
 <a href="https://github.com/abideya/Intelligent-IoT-Based-Energy-Monitoring-and-Optimization">
-  <img width="100%" src="./energy.svg" alt="Intelligent IoT-based energy monitoring and optimization" />
+  <img width="100%" src="./energy (1).svg" alt="Intelligent IoT-based energy monitoring and optimization" />
 </a>
 
 ## 📊 GitHub Dashboard
