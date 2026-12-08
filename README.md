@@ -20,6 +20,15 @@
 
 </div>
 
+## 📊 GitHub Dashboard
+
+<div align="center">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=abideya&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+
 ## 🚀 Featured Projects
 
 <a href="https://github.com/abideya/SensorWatch">
@@ -47,13 +56,6 @@ flowchart LR
   <img width="100%" src="./energy (1).svg" alt="Intelligent IoT-based energy monitoring and optimization" />
 </a>
 
-## 📊 GitHub Dashboard
-
-<div align="center">
-
-<img width="70%" src="https://streak-stats.demolab.com?user=abideya&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
 
 ---
 
